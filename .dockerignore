@@ -1,0 +1,9 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+bot.log
+calls_sample.json
+api_docs.txt
+*.pdf
+*.svg
